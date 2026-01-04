@@ -1,6 +1,12 @@
 import wikipedia
 
-start = wikipedia.random()
-end = wikipedia.random()
+title = wikipedia.random()
 
-print(f"Start: {start}, End: {end}")
+print(f"Start: {title}")
+
+page = wikipedia.page(title)
+links = page.links
+
+print(f"Found {len(links)} links.")
+for link in links:
+    print(link)
