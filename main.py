@@ -2,7 +2,6 @@ import wikipedia
 from collections import deque
 
 def find_wikipedia_path(start_title, target_title, max_depth=4):
-    """Finds a path from start_title to target_title using BFS."""
     queue = deque([(start_title, [start_title])])
     visited = set([start_title])
     depth = 0
